@@ -1,0 +1,11 @@
+@JoVision_HostAddress = http://localhost:5125
+
+GET {{JoVision_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{JoVision_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
