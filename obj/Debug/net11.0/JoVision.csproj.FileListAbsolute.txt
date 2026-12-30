@@ -90,3 +90,4 @@ D:\1JoVision\backend_tasks\obj\Debug\net11.0\refint\JoVision.dll
 D:\1JoVision\backend_tasks\obj\Debug\net11.0\JoVision.pdb
 D:\1JoVision\backend_tasks\obj\Debug\net11.0\JoVision.genruntimeconfig.cache
 D:\1JoVision\backend_tasks\obj\Debug\net11.0\ref\JoVision.dll
+D:\1JoVision\backend_tasks\bin\Debug\net11.0\Uploads\photo.json
