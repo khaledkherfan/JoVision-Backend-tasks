@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JoVision")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2f4fef8ea0a844833ac69a2c80ae36dbf3dea9b3")]
 [assembly: System.Reflection.AssemblyProductAttribute("JoVision")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JoVision")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

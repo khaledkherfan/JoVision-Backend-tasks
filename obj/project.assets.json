@@ -83,24 +83,26 @@
     ]
   },
   "packageFolders": {
-    "/Users/khaledkherfan/.nuget/packages/": {}
+    "C:\\Users\\khale\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/khaledkherfan/JoVision/JoVision.csproj",
+      "projectUniqueName": "D:\\1JoVision\\backend_tasks\\JoVision.csproj",
       "projectName": "JoVision",
-      "projectPath": "/Users/khaledkherfan/JoVision/JoVision.csproj",
-      "packagesPath": "/Users/khaledkherfan/.nuget/packages/",
-      "outputPath": "/Users/khaledkherfan/JoVision/obj/",
+      "projectPath": "D:\\1JoVision\\backend_tasks\\JoVision.csproj",
+      "packagesPath": "C:\\Users\\khale\\.nuget\\packages\\",
+      "outputPath": "D:\\1JoVision\\backend_tasks\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/Users/khaledkherfan/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\khale\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net11.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -151,7 +153,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/Users/khaledkherfan/Library/Application Support/dotnetup/dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,11.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,11.0.32767]",

@@ -1,4 +1,1 @@
-POST http://localhost:5125/api/BirthDateForm
-Content-Type: application/x-www-form-urlencoded
-
-name=&years=2004&months=11&days=11
+GET http://localhost:5125/api/Retrieve?fileName=photo.jpg&fileOwner=Ahmad
